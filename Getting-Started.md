@@ -19,7 +19,7 @@ using System.IO.SafeTraversal.Core;
  safeTraversal.LogError += (e, v) => WriteLine($"Error=`{v.ErrorMessage}`");
 ```
 
-3. Let's defnine the path that we would like to traverse as a global variable.
+3. Let's define the path that we would like to traverse as a global variable.
 
 ```csharp
  private readonly static string PATH_ONE = @"E:\sample data";
