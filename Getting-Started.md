@@ -1,6 +1,6 @@
 ### System.IO.SafeTraversal v2.0.0
 
-This library only contains one class called **SafeTraversal** that contains both instance methods and static methods. Let's jump to code!
+This library only contains one class called **SafeTraversal** that contains both instance methods and static methods. Let's jump to the code!
 
 1. Reference all the required namespaces.
 
