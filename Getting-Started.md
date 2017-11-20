@@ -12,8 +12,7 @@ using System.IO.SafeTraversal;
 //For .NET Core
 using System.IO.SafeTraversal.Core;
 ```
-
-2. To use instance error logging functionality, instantiate SafeTraversal class inside a method or as a global variable and subscribe its event
+2. To use instance error logging functionality, instantiate SafeTraversal class inside a method or as a global variable and subscribe its event within method or constructor
 
 ```csharp
  SafeTraversal safeTraversal = new SafeTraversal();
